@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Expense Tracker</h1>
+
+        <div class="balance">
+            <h2>Balance</h2>
+            <p id="balance">0</p>
+        </div>
+
+        <div class="form">
+            <input type="text" id="desc" placeholder="Description">
+            <input type="number" id="amount" placeholder="Amount">
+            <button onclick="addTransaction()">Add</button>
+        </div>
+
+        <h3>Transactions</h3>
+        <ul id="list"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
